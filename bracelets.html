@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@300;400;700&amp;family=Manrope:wght@300;400;500;700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container": "#edeeea",
+                        "error-container": "#fe8983",
+                        "surface": "#faf9f6",
+                        "tertiary-dim": "#525351",
+                        "error": "#9f403d",
+                        "on-tertiary-container": "#5b5c5a",
+                        "on-primary-container": "#525151",
+                        "tertiary-fixed": "#f4f3f1",
+                        "surface-variant": "#e0e4de",
+                        "surface-tint": "#5f5e5e",
+                        "secondary-container": "#e3e2e2",
+                        "on-secondary-container": "#515252",
+                        "on-tertiary-fixed": "#494a48",
+                        "surface-bright": "#faf9f6",
+                        "secondary-dim": "#525353",
+                        "on-primary-fixed": "#403f3f",
+                        "on-background": "#2f3430",
+                        "tertiary": "#5e5f5d",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-error-container": "#752121",
+                        "secondary-fixed-dim": "#d5d4d4",
+                        "on-secondary-fixed": "#3e3f40",
+                        "primary-dim": "#535252",
+                        "tertiary-fixed-dim": "#e6e5e2",
+                        "outline-variant": "#afb3ae",
+                        "primary-container": "#e5e2e1",
+                        "on-surface-variant": "#5c605c",
+                        "primary": "#5f5e5e",
+                        "inverse-surface": "#0d0f0d",
+                        "inverse-primary": "#ffffff",
+                        "surface-container-low": "#f4f4f0",
+                        "on-tertiary-fixed-variant": "#666664",
+                        "primary-fixed": "#e5e2e1",
+                        "on-secondary": "#faf9f8",
+                        "surface-container-high": "#e6e9e4",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e0e4de",
+                        "tertiary-container": "#f4f3f1",
+                        "on-secondary-fixed-variant": "#5b5c5c",
+                        "background": "#faf9f6",
+                        "on-error": "#fff7f6",
+                        "secondary": "#5e5f5f",
+                        "surface-dim": "#d6dbd5",
+                        "error-dim": "#4e0309",
+                        "on-primary": "#faf7f6",
+                        "inverse-on-surface": "#9d9d9a",
+                        "secondary-fixed": "#e3e2e2",
+                        "on-surface": "#2f3430",
+                        "outline": "#777c77",
+                        "on-tertiary": "#faf9f6"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "0rem", "lg": "0rem", "xl": "0rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopAppBar -->
+    <header
+        class="fixed top-0 w-full flex justify-between items-center px-12 py-8 bg-[#faf9f6]/80 dark:bg-[#2f3430]/80 backdrop-blur-xl z-50 shadow-[0_20px_40px_rgba(47,52,48,0.06)]">
+        <div class="flex items-center">
+            <a href="veira.html" class="font-['Noto_Serif'] text-2xl tracking-[0.3em] font-light text-[#2f3430] dark:text-[#faf9f6]">
+                VEIRA</a>
+        </div>
+        <nav class="hidden md:flex gap-10">
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                href="rings.html">Rings</a>
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                href="#">Earrings</a>
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#2f3430] dark:text-[#faf9f6] border-b border-[#2f3430] dark:border-[#faf9f6] pb-1"
+                href="bracelets.html">Bracelets</a>
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                href="neckless.html">Necklaces</a>
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                href="#">More</a>
+        </nav>
+        <div class="flex items-center gap-6 text-[#5f5e5e] dark:text-[#afb3ae]">
+            <button class="hover:text-[#2f3430] transition-colors"><span class="material-symbols-outlined"
+                    data-icon="person">person</span></button>
+            <button class="hover:text-[#2f3430] transition-colors"><span class="material-symbols-outlined"
+                    data-icon="favorite">favorite</span></button>
+            <button class="hover:text-[#2f3430] transition-colors"><span class="material-symbols-outlined"
+                    data-icon="shopping_bag">shopping_bag</span></button>
+        </div>
+    </header>
+    <main class="pt-40 pb-24">
+        <!-- Hero Section -->
+        <section class="px-12 mb-24 max-w-7xl mx-auto text-center">
+            <span class="font-label text-[10px] tracking-[0.3em] uppercase text-primary mb-6 block">The
+                Collection</span>
+            <h2 class="font-headline text-5xl md:text-7xl text-on-surface leading-tight mb-8">Crafted Movement:
+                <br /><span class="italic font-light">Bracelets</span></h2>
+            <p class="font-body text-lg text-on-surface-variant max-w-xl mx-auto leading-relaxed">
+                An exploration of fluidity captured in solid form. Our bracelets and cuffs are designed to move
+                as you do, mimicking the rhythmic pulse of silver and gold against the skin.
+            </p>
+        </section>
+        <!-- Product Grid -->
+        <section class="px-12 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-y-24 gap-x-12">
+                <!-- Product 1 -->
+                <div class="flex flex-col">
+                    <div class="aspect-[3/4] bg-surface-container-low mb-8 relative group overflow-hidden">
+                        <img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-110 transition-transform duration-1000"
+                            data-alt="Minimalist solid gold bangle on white surface"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAyXnwXR2F7VMl-Ve-1DRUlHNBT3Oo0aGJ2Xz-UOPebgLdSOrJ45qKpkygOmNKZBdC6b7SZbJUXFozm_NqWD672fIWg7tLNfo4_pMHHQswJ_As7pvKR0q2R9z1N1pwUfBqqKbYEKhps0-ieJAhjaySUpZrS60roo0_jYUIFjeJMczp_TGQaH35mltO_dwluVraF7OvFqWTDUUhsmiTxrWU-dnQRPwmtujUBWQiIlRRFF37xK_NZsSz36NCULZQESuyBYobuO7S-BQ" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <button
+                            class="absolute bottom-6 right-6 w-12 h-12 bg-on-background text-surface flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                            <span class="material-symbols-outlined" data-icon="add">add</span>
+                        </button>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-headline text-xl mb-1">Aurelia Solid Cuff</h3>
+                            <p class="font-body text-xs uppercase tracking-widest text-outline">18K Yellow Gold</p>
+                        </div>
+                        <p class="font-label text-sm text-on-surface">$2,450</p>
+                    </div>
+                </div>
+                <!-- Product 2 (Asymmetric shift) -->
+                <div class="flex flex-col md:translate-y-12">
+                    <div class="aspect-[3/4] bg-surface-container-low mb-8 relative group overflow-hidden">
+                        <img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-110 transition-transform duration-1000"
+                            data-alt="Modern sculptural silver bracelet"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIfBLg2g7PINtMwqhui-9oFIEwt5S8b3CNDQW1rIIkHrcW0JQwOwvSheAJ3IfnndXQLCQkXyV8p1Xa31CZQbahztqBFtJxTyXzfu6GnjvTtwUI1dvkFaMyXHqPD6q1zAl9qX3oGiOdXA8cyvlOmqZgnoMF3Ch3ctQdj-hjYZ4vU8_B5xedBhDeRoQBxf80by1axWzyMscqd-OvdiL4atqjOz-O-lT05wRxo6iNsaXfmtYlwMfKViuJvzcRUvJdftdqdwgidz0RW0E" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <button
+                            class="absolute bottom-6 right-6 w-12 h-12 bg-on-background text-surface flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                            <span class="material-symbols-outlined" data-icon="add">add</span>
+                        </button>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-headline text-xl mb-1">Liquid Silver Link</h3>
+                            <p class="font-body text-xs uppercase tracking-widest text-outline">Sterling Silver</p>
+                        </div>
+                        <p class="font-label text-sm text-on-surface">$890</p>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="flex flex-col">
+                    <div class="aspect-[3/4] bg-surface-container-low mb-8 relative group overflow-hidden">
+                        <img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-110 transition-transform duration-1000"
+                            data-alt="Dainty diamond encrusted bracelet"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5UpQ87C69qalGsunHLL3EDY6e5WEbKroafPs77GVCZu60hd9jqGbMjnLGev4XPem2u_MA2yr_4D8OCAtwBTi29SBqfkdKL-ygfljQ_ul_jRrDmWYmIJbXNMY3iZSwvrYL2RyL4g8rrPgphYaXThTtV8yORw9_BiujZhEbbsa4baYJLOWUThyALyxuJGalfU0fetPFDHzMvLLvj7u-fHjutb_7De7o-Pr5P234Zm1jQqlaxSrO6vcI5ZXGieDeFx0bDwEXXrAA_Ag" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <button
+                            class="absolute bottom-6 right-6 w-12 h-12 bg-on-background text-surface flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                            <span class="material-symbols-outlined" data-icon="add">add</span>
+                        </button>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-headline text-xl mb-1">Ethereal Diamond Line</h3>
+                            <p class="font-body text-xs uppercase tracking-widest text-outline">White Gold &amp; Pavé
+                            </p>
+                        </div>
+                        <p class="font-label text-sm text-on-surface">$4,100</p>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="flex flex-col">
+                    <div class="aspect-[3/4] bg-surface-container-low mb-8 relative group overflow-hidden">
+                        <img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-110 transition-transform duration-1000"
+                            data-alt="Bold sculptural gold cuff"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkQyiOevSTJV4iUUllwK3yKDb_2dchsx9-biwkMOPa95bmfH_r06utoEXUQ3drwpoAankWk-he7m1ARe88p_LFITGgsCwyJtmyieEztc4aO669Io57G1Xe2q2z1L6MKirw9uWwlzhnaZuKUiYvdYnLBK6n9_nRhXEB3TjfU8lc0lB6wzHWhPRGYBdgOq4v6aYGo6trlvSLkfjeWYNxaipTtbfGCeEZUWls6caOypBEkRZJJzt1qgHRLxPZWeTOjbGzrO-VqYabnGU" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <button
+                            class="absolute bottom-6 right-6 w-12 h-12 bg-on-background text-surface flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                            <span class="material-symbols-outlined" data-icon="add">add</span>
+                        </button>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-headline text-xl mb-1">Monumental Gold Wrap</h3>
+                            <p class="font-body text-xs uppercase tracking-widest text-outline">Satin Finish 18K</p>
+                        </div>
+                        <p class="font-label text-sm text-on-surface">$3,200</p>
+                    </div>
+                </div>
+                <!-- Product 5 (Asymmetric shift) -->
+                <div class="flex flex-col md:translate-y-12">
+                    <div class="aspect-[3/4] bg-surface-container-low mb-8 relative group overflow-hidden">
+                        <img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-110 transition-transform duration-1000"
+                            data-alt="Intricate braided silver bracelet"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBgeSKs_PBK72kUUkwtC0QEdYecOBlXTzzEHipzSrxdG1Rhi4BfaxyAkPOvzqCIDY29e7aJZa6ml_bq03m2I7ncM4uwGlCVaIX8FgtjPBbU7w3zcMx7bJhID4QehT8OGWWfj0B7DKYBZinr2I5IciyHQ6jGMwIS1EfK4Dmv7RuVbUtxB_av3y99ecuM0xldfdX_RCFg_ajpzokvBSfmSPGEkIk73rV8MZjbiGiqDk43O7NLtGhONsbj-PUcGGgkMhKe8lJWgvRJpdk" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <button
+                            class="absolute bottom-6 right-6 w-12 h-12 bg-on-background text-surface flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                            <span class="material-symbols-outlined" data-icon="add">add</span>
+                        </button>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-headline text-xl mb-1">Nexus Braided Band</h3>
+                            <p class="font-body text-xs uppercase tracking-widest text-outline">Oxidized Silver</p>
+                        </div>
+                        <p class="font-label text-sm text-on-surface">$650</p>
+                    </div>
+                </div>
+                <!-- Product 6 -->
+                <div class="flex flex-col">
+                    <div class="aspect-[3/4] bg-surface-container-low mb-8 relative group overflow-hidden">
+                        <img class="w-full h-full object-cover mix-blend-multiply group-hover:scale-110 transition-transform duration-1000"
+                            data-alt="Classic minimal rose gold bangle"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8gdCCqqJqrwUxjI2kck4nDnL3R-2xuYyG-20adz0TIyREB8w_pVGj9eOw4sO2VCgqX8kMILMMYCHwfV2h9Ie6TActeLcHzSHGBu5NDr4hgjP80AQQ7JB2ePFUXG640JsLllypVPgYvSHahWjGSSKgYQsZbxR1O2F3S9JtTlX6WjnnoCE_ALSpGRvAc2zKtSwO6eau4j3YtMBYOO8xDSz38m7qvTBbLpnB8XuUjnUbhmNCmxO1D5EOs18Ox_mfK_wnVjQU2_dXW-8" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                        </div>
+                        <button
+                            class="absolute bottom-6 right-6 w-12 h-12 bg-on-background text-surface flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-500 translate-y-4 group-hover:translate-y-0">
+                            <span class="material-symbols-outlined" data-icon="add">add</span>
+                        </button>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="font-headline text-xl mb-1">Solaris Thin Bangle</h3>
+                            <p class="font-body text-xs uppercase tracking-widest text-outline">Rose Gold</p>
+                        </div>
+                        <p class="font-label text-sm text-on-surface">$1,150</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Gallery / Mood Section -->
+        <section class="mt-48 px-12 py-32 bg-surface-container-low relative overflow-hidden">
+            <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center gap-16">
+                <div class="w-full md:w-1/3">
+                    <h2 class="font-headline text-4xl mb-6">The Essence of the Atelier</h2>
+                    <p class="font-body text-on-surface-variant leading-relaxed mb-8">
+                        Every piece is forged by hand in our quiet studio, ensuring no two curves are ever identical. We
+                        value the slight imperfections that signify a life lived in motion.
+                    </p>
+                    <button
+                        class="px-8 py-4 bg-on-background text-surface font-label text-[10px] tracking-widest uppercase hover:bg-primary transition-colors duration-300">Explore
+                        the Process</button>
+                </div>
+                <div class="w-full md:w-2/3 grid grid-cols-2 gap-4">
+                    <div class="aspect-square bg-surface-container overflow-hidden">
+                        <img class="w-full h-full object-cover" data-alt="Artisans hands working with silver tools"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg48VRkTkp43yR7y0L4HwzPLlnLMJWwl-NoWVtx4OTjzMsVVQ_QoQV7tvQa8RT3reZZyFbpIUz78bPQX7gxKsLSwcm66aSOeagIf0TVI06i3WQYSN-sj8o-Pr0GsTsRTo3KdVrOAGHUtXoah4YTJYVphTeWJq364sDFqZ6TJD9-9xouIxz6FDpru5UUF2nlrJUeLfiT728guA40A8WdSLelK9HxqE2kyBd4wklZi_S8NQX12F0ON6kxYEhu1YhiUhoZTc79qB6Myw" />
+                    </div>
+                    <div class="aspect-square bg-surface-container overflow-hidden translate-y-8">
+                        <img class="w-full h-full object-cover" data-alt="Close up of raw gold and metal fragments"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUqSY_nCUGujB3HbgsPi6Y4OWHSjPGFBbcdFQaoze6-H48Oahx08Og0JPeIfrjH1fBPqnUCNbEhKiN-QRBS1Dn4EiReHvHSlz0QJEmtssrcezCJW5nHyqetljHoMX8pP6sRlCWNb6Vm3R1knYPlf_dnPzPR8qDzy5jMJ_n-WgwGHd-re-p8G08VPp_L-198gMWCU1vh_zG1Gnf3rEYq9Q1KWKhOF5rs5DEexNO9snJKrwXggPZdus7K3-xvA1RfImQJ0PV_ly_9G0" />
+                    </div>
+                </div>
+            </div>
+            <div
+                class="absolute -bottom-20 -left-20 font-headline text-[20rem] text-on-background/5 select-none pointer-events-none uppercase tracking-tighter">
+                Veira</div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full px-12 py-24 flex flex-col items-center gap-12 bg-[#f4f4f0] dark:bg-[#1a1a1a]">
+        <div class="font-['Noto_Serif'] text-xl tracking-[0.2em] text-[#2f3430] dark:text-[#faf9f6]">VEIRA</div>
+        <nav class="flex flex-wrap justify-center gap-8 md:gap-16">
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all"
+                href="#">The Atelier</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all"
+                href="#">Bespoke</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all"
+                href="#">Care Guide</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all"
+                href="#">Shipping</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all"
+                href="#">Contact</a>
+        </nav>
+        <div class="w-full max-w-sm pt-8 border-t border-outline-variant/30 flex flex-col items-center gap-6">
+            <div class="flex gap-8 text-[#5f5e5e]">
+                <span class="material-symbols-outlined hover:text-on-background cursor-pointer"
+                    data-icon="share">share</span>
+                <span class="material-symbols-outlined hover:text-on-background cursor-pointer"
+                    data-icon="mail">mail</span>
+                <span class="material-symbols-outlined hover:text-on-background cursor-pointer"
+                    data-icon="location_on">location_on</span>
+            </div>
+            <p
+                class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#2f3430] dark:text-[#faf9f6] text-center opacity-80">
+                © 2024 VEIRA ATELIER. ALL RIGHTS RESERVED.
+            </p>
+        </div>
+    </footer>
+</body>
+
+</html>

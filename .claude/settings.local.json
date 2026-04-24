@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.mejuri.com)",
+      "WebFetch(domain:www.vrai.com)",
+      "WebFetch(domain:www.tiffany.com)",
+      "WebSearch"
+    ]
+  }
+}

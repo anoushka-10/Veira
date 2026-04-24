@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container": "#edeeea",
+                        "error-container": "#fe8983",
+                        "surface": "#faf9f6",
+                        "tertiary-dim": "#525351",
+                        "error": "#9f403d",
+                        "on-tertiary-container": "#5b5c5a",
+                        "on-primary-container": "#525151",
+                        "tertiary-fixed": "#f4f3f1",
+                        "surface-variant": "#e0e4de",
+                        "surface-tint": "#5f5e5e",
+                        "secondary-container": "#e3e2e2",
+                        "on-secondary-container": "#515252",
+                        "on-tertiary-fixed": "#494a48",
+                        "surface-bright": "#faf9f6",
+                        "secondary-dim": "#525353",
+                        "on-primary-fixed": "#403f3f",
+                        "on-background": "#2f3430",
+                        "tertiary": "#5e5f5d",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-error-container": "#752121",
+                        "secondary-fixed-dim": "#d5d4d4",
+                        "on-secondary-fixed": "#3e3f40",
+                        "primary-dim": "#535252",
+                        "tertiary-fixed-dim": "#e6e5e2",
+                        "outline-variant": "#afb3ae",
+                        "primary-container": "#e5e2e1",
+                        "on-surface-variant": "#5c605c",
+                        "primary": "#5f5e5e",
+                        "inverse-surface": "#0d0f0d",
+                        "inverse-primary": "#ffffff",
+                        "surface-container-low": "#f4f4f0",
+                        "on-tertiary-fixed-variant": "#666664",
+                        "primary-fixed": "#e5e2e1",
+                        "on-secondary": "#faf9f8",
+                        "surface-container-high": "#e6e9e4",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e0e4de",
+                        "tertiary-container": "#f4f3f1",
+                        "on-secondary-fixed-variant": "#5b5c5c",
+                        "background": "#faf9f6",
+                        "on-error": "#fff7f6",
+                        "secondary": "#5e5f5f",
+                        "surface-dim": "#d6dbd5",
+                        "error-dim": "#4e0309",
+                        "on-primary": "#faf7f6",
+                        "inverse-on-surface": "#9d9d9a",
+                        "secondary-fixed": "#e3e2e2",
+                        "on-surface": "#2f3430",
+                        "outline": "#777c77",
+                        "on-tertiary": "#faf9f6"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            font-size: 20px;
+        }
+
+        .atelier-zoom:hover .zoom-overlay {
+            opacity: 1;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #faf9f6;
+        }
+
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #afb3ae;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopAppBar -->
+    <header
+        class="fixed top-0 w-full flex justify-between items-center px-12 py-8 bg-[#faf9f6]/80 dark:bg-[#2f3430]/80 backdrop-blur-xl z-50 shadow-[0_20px_40px_rgba(47,52,48,0.06)]">
+        <div class="flex items-center gap-12">
+            <a href="veira.html" class="font-['Noto_Serif'] text-2xl tracking-[0.3em] font-light text-[#2f3430] dark:text-[#faf9f6]">
+                VEIRA</a>
+            <nav class="hidden md:flex gap-8 items-center">
+                <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#2f3430] dark:text-[#faf9f6] border-b border-[#2f3430] dark:border-[#faf9f6] pb-1 transition-all duration-500"
+                    href="rings.html">Rings</a>
+                <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                    href="#">Earrings</a>
+                <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                    href="bracelets.html">Bracelets</a>
+                <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                    href="neckless.html">Necklaces</a>
+                <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                    href="#">More</a>
+            </nav>
+        </div>
+        <div class="flex items-center gap-6 text-[#5f5e5e] dark:text-[#afb3ae]">
+            <button
+                class="hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500 scale-105 duration-700 ease-in-out">
+                <span class="material-symbols-outlined" data-icon="person">person</span>
+            </button>
+            <button
+                class="hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500 scale-105 duration-700 ease-in-out">
+                <span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+            </button>
+            <button
+                class="hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500 scale-105 duration-700 ease-in-out">
+                <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+            </button>
+        </div>
+    </header>
+    <main class="pt-32 pb-24">
+        <!-- Hero Section -->
+        <section class="px-12 mb-24 text-center">
+            <span class="font-label text-[11px] tracking-[0.25em] uppercase text-primary mb-6 block">The
+                Atelier</span>
+            <h2 class="font-headline text-6xl md:text-8xl leading-[1.1] text-on-background">The Ring <br />Atelier
+            </h2>
+            <p class="font-body text-lg text-on-surface-variant leading-relaxed max-w-xl mx-auto mt-6">
+                Explore a curated selection of sculpted perfection. Each piece is forged with singular intent,
+                blending heritage craftsmanship with contemporary architectural forms.
+            </p>
+        </section>
+        <section class="px-12 grid grid-cols-12 gap-16">
+            <!-- Sidebar Filters -->
+            <aside class="col-span-12 md:col-span-3 sticky top-40 h-fit">
+                <div class="flex flex-col gap-12">
+                    <div>
+                        <h3
+                            class="font-label text-[11px] tracking-[0.15rem] uppercase text-on-background mb-8 pb-4 border-b border-outline-variant/20">
+                            Material</h3>
+                        <div class="flex flex-col gap-4">
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <div
+                                    class="w-4 h-4 border border-outline-variant group-hover:border-on-background transition-colors flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-on-background opacity-0 transition-opacity"></div>
+                                </div>
+                                <span
+                                    class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-background transition-colors">18k
+                                    Yellow Gold</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <div
+                                    class="w-4 h-4 border border-outline-variant group-hover:border-on-background transition-colors flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-on-background opacity-0 transition-opacity"></div>
+                                </div>
+                                <span
+                                    class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-background transition-colors">Sterling
+                                    Silver</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <div
+                                    class="w-4 h-4 border border-outline-variant group-hover:border-on-background transition-colors flex items-center justify-center">
+                                    <div class="w-2 h-2 bg-on-background opacity-100 transition-opacity"></div>
+                                </div>
+                                <span
+                                    class="font-label text-xs uppercase tracking-wider text-on-background transition-colors">Platinum</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div>
+                        <h3
+                            class="font-label text-[11px] tracking-[0.15rem] uppercase text-on-background mb-8 pb-4 border-b border-outline-variant/20">
+                            Stone</h3>
+                        <div class="flex flex-col gap-4">
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <span
+                                    class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-background transition-colors">Diamond</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <span
+                                    class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-background transition-colors">Sapphire</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <span
+                                    class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-background transition-colors">Emerald</span>
+                            </label>
+                            <label class="flex items-center gap-3 cursor-pointer group">
+                                <span
+                                    class="font-label text-xs uppercase tracking-wider text-on-surface-variant group-hover:text-on-background transition-colors">No
+                                    Stone</span>
+                            </label>
+                        </div>
+                    </div>
+                    <div>
+                        <h3
+                            class="font-label text-[11px] tracking-[0.15rem] uppercase text-on-background mb-8 pb-4 border-b border-outline-variant/20">
+                            Size</h3>
+                        <div class="grid grid-cols-4 gap-2">
+                            <button
+                                class="p-3 border border-outline-variant/20 font-label text-[10px] hover:border-on-background transition-colors">4</button>
+                            <button
+                                class="p-3 border border-on-background font-label text-[10px] bg-on-background text-surface">5</button>
+                            <button
+                                class="p-3 border border-outline-variant/20 font-label text-[10px] hover:border-on-background transition-colors">6</button>
+                            <button
+                                class="p-3 border border-outline-variant/20 font-label text-[10px] hover:border-on-background transition-colors">7</button>
+                            <button
+                                class="p-3 border border-outline-variant/20 font-label text-[10px] hover:border-on-background transition-colors">8</button>
+                            <button
+                                class="p-3 border border-outline-variant/20 font-label text-[10px] hover:border-on-background transition-colors">9</button>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+            <!-- Product Grid -->
+            <div class="col-span-12 md:col-span-9">
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-y-20 gap-x-12">
+                    <!-- Product 1 -->
+                    <div class="group cursor-pointer">
+                        <div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden relative atelier-zoom">
+                            <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                data-alt="Minimalist gold ring with geometric design"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAi02oX8_DlrSdv_cEULXsdXWiUoK3ROQFR3Ow8WjmyffIWkFaxjJeMPFFX0MDuE73VwC_vSL9RIZlIX8dqCGT7YmQwHy8-YAhaHmtpuqMxdRKcK8izopPkz6K3W8iLXOePF8w-jLtPQkZ5Hlu-HS8jF7_kIVl-9y62oWUyTLFXQhO9XPUI01oNI7tZU29h62_Kg75-ngGkhICgkuFvTvd3SEm0r0CkPj5oBprkpx33yQtIcfIqWu2pFOfBm2BMl9yMvMTKctttP0s" />
+                            <div
+                                class="absolute inset-0 bg-surface/40 backdrop-blur-md opacity-0 transition-opacity duration-500 flex items-center justify-center zoom-overlay">
+                                <button
+                                    class="bg-on-background text-surface px-8 py-3 font-label text-[11px] tracking-widest uppercase hover:bg-primary transition-colors">Quick
+                                    View</button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-headline text-lg text-on-background mb-1">Aurelia Band</h4>
+                                <p class="font-label text-[10px] uppercase tracking-widest text-primary">18k Yellow Gold
+                                </p>
+                            </div>
+                            <span class="font-body text-on-surface-variant">$1,850</span>
+                        </div>
+                    </div>
+                    <!-- Product 2 -->
+                    <div class="group cursor-pointer lg:mt-12">
+                        <div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden relative atelier-zoom">
+                            <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                data-alt="Elegant silver ring with sapphire center stone"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2qEBQcFO3FK9RXTscf5eIHV89VYFaohGy7TQ6ps3GvPWXQLi29cKr2CFh8-3eOpUAhFxYvtykcobs4JVTJ-ocOFFdtsJKUilwcIDAS-kBF7wouNeu0fi81PpJBpnmsQG0nhvmphhGBBq1kfCd07sVCVqErH-VCeo9H4aogRk43aAF80MGpavkWqlG5q4v-eH4fqK1T4AM1I0bMd5BlawOD4QLWNXz5bhp0m7SJK7eYc1I5aetzdUpNtGS5jua7ktc_LE1KihVfYM" />
+                            <div
+                                class="absolute inset-0 bg-surface/40 backdrop-blur-md opacity-0 transition-opacity duration-500 flex items-center justify-center zoom-overlay">
+                                <button
+                                    class="bg-on-background text-surface px-8 py-3 font-label text-[11px] tracking-widest uppercase hover:bg-primary transition-colors">Quick
+                                    View</button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-headline text-lg text-on-background mb-1">Midnight Helix</h4>
+                                <p class="font-label text-[10px] uppercase tracking-widest text-primary">Sterling Silver
+                                    &amp; Sapphire</p>
+                            </div>
+                            <span class="font-body text-on-surface-variant">$2,400</span>
+                        </div>
+                    </div>
+                    <!-- Product 3 -->
+                    <div class="group cursor-pointer">
+                        <div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden relative atelier-zoom">
+                            <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                data-alt="Textured platinum band with artisanal finish"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuB5cS9hE17IL04qAVNFApQjbAOEat_vnuNofchVWKcvKxCdGJc4iP9ZmU6OqGFbnR_dM9wLkWdTr7n9pv-NmEpfEotFYW8b331QEZdgD9LsH-KbaWM32jRXid3K6II-XgxFjeo3voCeaiKGnH79k2udI8e-kwlgAfzsoqHdMZhuBLJ-SE8uIs3UNzTmd5ioOC5bR48BPY-IF5LXwQnEOBVqsFDnpvMP7C-bBicrIryZ-FhkOx3UcDP1LpC9FJeRuEEqtcoL_XJE7g0" />
+                            <div
+                                class="absolute inset-0 bg-surface/40 backdrop-blur-md opacity-0 transition-opacity duration-500 flex items-center justify-center zoom-overlay">
+                                <button
+                                    class="bg-on-background text-surface px-8 py-3 font-label text-[11px] tracking-widest uppercase hover:bg-primary transition-colors">Quick
+                                    View</button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-headline text-lg text-on-background mb-1">Sculptura Prime</h4>
+                                <p class="font-label text-[10px] uppercase tracking-widest text-primary">Brushed
+                                    Platinum</p>
+                            </div>
+                            <span class="font-body text-on-surface-variant">$3,100</span>
+                        </div>
+                    </div>
+                    <!-- Product 4 -->
+                    <div class="group cursor-pointer">
+                        <div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden relative atelier-zoom">
+                            <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                data-alt="Dainty gold ring with micro diamonds"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-mQmCh_w1kybch6Cg6m8ChYgypOInKdARQaW09H_xCJ76UeOCS7FinD8VmUjDg-jKB0LHvWy8JbAgVyfenmkzwz8eQQCtyqnCmzo_DjcwdOVbo6cxbXcOLCLJywUtb9g2FI99En281D0VHLb584miUEyMQlYpWLMfRwqt-VEbesukSOxFpI3iH66fdvMtv59KLYv4OaJ6jWHS7UnHJKMKD34gwGqFpC4etknim6ETfHxuFDyx8CQPM_rpST8Eaj5uy-YtEQl_r1Y" />
+                            <div
+                                class="absolute inset-0 bg-surface/40 backdrop-blur-md opacity-0 transition-opacity duration-500 flex items-center justify-center zoom-overlay">
+                                <button
+                                    class="bg-on-background text-surface px-8 py-3 font-label text-[11px] tracking-widest uppercase hover:bg-primary transition-colors">Quick
+                                    View</button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-headline text-lg text-on-background mb-1">Lumina Thread</h4>
+                                <p class="font-label text-[10px] uppercase tracking-widest text-primary">18k Gold &amp;
+                                    Diamond</p>
+                            </div>
+                            <span class="font-body text-on-surface-variant">$1,250</span>
+                        </div>
+                    </div>
+                    <!-- Product 5 -->
+                    <div class="group cursor-pointer lg:mt-12">
+                        <div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden relative atelier-zoom">
+                            <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                data-alt="Heavy structural silver signet ring"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBuy0WKRg7sgZdh6oAU8us_f61ez_tD8H4JUTPVpRgon9B972pR-uoysxrlE0xhCVF-6XyXbdsXSymdxvcJmaBMOFE0iki7vYepmVek4GvVqaGibQsvGH8XjaZJqr6CKQ6Fqvoa8O3qhLqe1cdI1DDDvbjuOXS3dk7tbepnoRrNNd5Dqw2P12n0nErjWcosD57Mof-KFKeaxXkIpeWpnmSZvtUJ9pxcfQSJSpqlFwoitPD7iTpoSA7TMJB_rdbnyDkNKuLHNOPcZ_M" />
+                            <div
+                                class="absolute inset-0 bg-surface/40 backdrop-blur-md opacity-0 transition-opacity duration-500 flex items-center justify-center zoom-overlay">
+                                <button
+                                    class="bg-on-background text-surface px-8 py-3 font-label text-[11px] tracking-widest uppercase hover:bg-primary transition-colors">Quick
+                                    View</button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-headline text-lg text-on-background mb-1">Cubic Monolith</h4>
+                                <p class="font-label text-[10px] uppercase tracking-widest text-primary">Sterling Silver
+                                </p>
+                            </div>
+                            <span class="font-body text-on-surface-variant">$950</span>
+                        </div>
+                    </div>
+                    <!-- Product 6 -->
+                    <div class="group cursor-pointer">
+                        <div class="aspect-[4/5] bg-surface-container-low mb-6 overflow-hidden relative atelier-zoom">
+                            <img class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
+                                data-alt="Intricate emerald-cut ring in gold"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLSwWLxTfKGBWazNb-XcHFa4LWmXIgLvczBT7CnPAxKe5FQtWnNe6e-YYANIbBNZQvUQ0_L1mr-LcFoOvgk2Wa5APtVEZwpYdaJJ9mD27TSctv0AhXy_Ncyl-4IhGaLDxYHrPMD5sSafjVnUHpnCqn_Px6cWeCz4iw7dx7coI1nucnopR2vX-xpak9clH2laZ8JDE6OTta-Dk4HDei3rj9zkYzbtVnKRjLdq7Ymlp4EEnpN_gFr4ocorDGRaGBw9PoERXpCeM4HX4" />
+                            <div
+                                class="absolute inset-0 bg-surface/40 backdrop-blur-md opacity-0 transition-opacity duration-500 flex items-center justify-center zoom-overlay">
+                                <button
+                                    class="bg-on-background text-surface px-8 py-3 font-label text-[11px] tracking-widest uppercase hover:bg-primary transition-colors">Quick
+                                    View</button>
+                            </div>
+                        </div>
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-headline text-lg text-on-background mb-1">Verdant Crown</h4>
+                                <p class="font-label text-[10px] uppercase tracking-widest text-primary">18k Gold &amp;
+                                    Emerald</p>
+                            </div>
+                            <span class="font-body text-on-surface-variant">$4,200</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full px-12 py-24 flex flex-col items-center gap-12 bg-[#f4f4f0] dark:bg-[#1a1a1a] rounded-none">
+        <h3 class="font-['Noto_Serif'] text-xl tracking-[0.2em] text-[#2f3430] dark:text-[#faf9f6]">VEIRA</h3>
+        <nav class="flex flex-wrap justify-center gap-12">
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100"
+                href="#">The Atelier</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100"
+                href="#">Bespoke</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100"
+                href="#">Care Guide</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100"
+                href="#">Shipping</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100"
+                href="#">Contact</a>
+        </nav>
+        <div class="pt-12 border-t border-outline-variant/10 w-full text-center">
+            <p class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e]">© 2024 VEIRA ATELIER.
+                ALL RIGHTS RESERVED.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

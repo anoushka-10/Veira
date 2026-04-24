@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>VEIRA | Timeless Grace: Necklaces</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&amp;family=Manrope:wght@200..800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "surface-container": "#edeeea",
+                        "error-container": "#fe8983",
+                        "surface": "#faf9f6",
+                        "tertiary-dim": "#525351",
+                        "error": "#9f403d",
+                        "on-tertiary-container": "#5b5c5a",
+                        "on-primary-container": "#525151",
+                        "tertiary-fixed": "#f4f3f1",
+                        "surface-variant": "#e0e4de",
+                        "surface-tint": "#5f5e5e",
+                        "secondary-container": "#e3e2e2",
+                        "on-secondary-container": "#515252",
+                        "on-tertiary-fixed": "#494a48",
+                        "surface-bright": "#faf9f6",
+                        "secondary-dim": "#525353",
+                        "on-primary-fixed": "#403f3f",
+                        "on-background": "#2f3430",
+                        "tertiary": "#5e5f5d",
+                        "primary-fixed-dim": "#d6d4d3",
+                        "on-primary-fixed-variant": "#5c5b5b",
+                        "on-error-container": "#752121",
+                        "secondary-fixed-dim": "#d5d4d4",
+                        "on-secondary-fixed": "#3e3f40",
+                        "primary-dim": "#535252",
+                        "tertiary-fixed-dim": "#e6e5e2",
+                        "outline-variant": "#afb3ae",
+                        "primary-container": "#e5e2e1",
+                        "on-surface-variant": "#5c605c",
+                        "primary": "#5f5e5e",
+                        "inverse-surface": "#0d0f0d",
+                        "inverse-primary": "#ffffff",
+                        "surface-container-low": "#f4f4f0",
+                        "on-tertiary-fixed-variant": "#666664",
+                        "primary-fixed": "#e5e2e1",
+                        "on-secondary": "#faf9f8",
+                        "surface-container-high": "#e6e9e4",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-highest": "#e0e4de",
+                        "tertiary-container": "#f4f3f1",
+                        "on-secondary-fixed-variant": "#5b5c5c",
+                        "background": "#faf9f6",
+                        "on-error": "#fff7f6",
+                        "secondary": "#5e5f5f",
+                        "surface-dim": "#d6dbd5",
+                        "error-dim": "#4e0309",
+                        "on-primary": "#faf7f6",
+                        "inverse-on-surface": "#9d9d9a",
+                        "secondary-fixed": "#e3e2e2",
+                        "on-surface": "#2f3430",
+                        "outline": "#777c77",
+                        "on-tertiary": "#faf9f6"
+                    },
+                    fontFamily: {
+                        "headline": ["Noto Serif"],
+                        "body": ["Manrope"],
+                        "label": ["Manrope"]
+                    },
+                    borderRadius: { "DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #faf9f6;
+            color: #2f3430;
+        }
+
+        .serif-display {
+            font-family: 'Noto Serif', serif;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+
+<body class="bg-surface selection:bg-primary-container selection:text-on-primary-container">
+    <!-- TopAppBar -->
+    <header
+        class="fixed top-0 w-full flex justify-between items-center px-12 py-8 bg-[#faf9f6]/80 dark:bg-[#2f3430]/80 backdrop-blur-xl z-50 shadow-[0_20px_40px_rgba(47,52,48,0.06)] no-border tonal-shift">
+        <div class="flex items-center gap-8">
+            <a href="veira.html" class="font-['Noto_Serif'] text-2xl tracking-[0.3em] font-light text-[#2f3430] dark:text-[#faf9f6]">
+                VEIRA</a>
+        </div>
+        <nav class="hidden md:flex gap-10 items-center">
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                href="rings.html">Rings</a>
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                href="#">Earrings</a>
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                href="bracelets.html">Bracelets</a>
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#2f3430] dark:text-[#faf9f6] border-b border-[#2f3430] dark:border-[#faf9f6] pb-1"
+                href="neckless.html">Necklaces</a>
+            <a class="font-['Manrope'] tracking-[0.1rem] uppercase text-[12px] font-medium text-[#5f5e5e] dark:text-[#afb3ae] hover:text-[#2f3430] dark:hover:text-[#faf9f6] transition-all duration-500"
+                href="#">More</a>
+        </nav>
+        <div class="flex items-center gap-6">
+            <button class="text-[#5f5e5e] hover:text-[#2f3430] transition-colors">
+                <span class="material-symbols-outlined" data-icon="person">person</span>
+            </button>
+            <button class="text-[#5f5e5e] hover:text-[#2f3430] transition-colors">
+                <span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+            </button>
+            <button class="text-[#5f5e5e] hover:text-[#2f3430] transition-colors">
+                <span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+            </button>
+        </div>
+    </header>
+    <main class="pt-48 pb-24">
+        <!-- Hero Section -->
+        <section class="px-12 mb-32 text-center">
+            <div class="max-w-7xl mx-auto">
+                <h2 class="serif-display text-7xl md:text-8xl font-light leading-tight tracking-tight mb-8">
+                    Timeless Grace:<br />Necklaces
+                </h2>
+                <p class="font-body text-primary text-lg leading-relaxed max-w-xl mx-auto">
+                    Explore a collection where artisanal sculpture meets the weight of history. Each piece is an
+                    intersection of liquid art and precious metal, designed to rest with effortless elegance.
+                </p>
+            </div>
+        </section>
+        <!-- Collection Filter/Header -->
+        <div class="px-12 mb-16 flex justify-between items-baseline border-b border-outline-variant/20 pb-4">
+            <span class="font-label text-xs tracking-[0.15rem] uppercase text-on-surface">Curated Essentials (12)</span>
+            <div class="flex gap-8 font-label text-[11px] tracking-widest uppercase text-primary">
+                <button class="hover:text-on-background transition-colors">Filter</button>
+                <button class="hover:text-on-background transition-colors">Sort: Featured</button>
+            </div>
+        </div>
+        <!-- Product Grid -->
+        <section class="px-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-x-12 gap-y-24">
+                <!-- Product 1: Chain -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+                        <img alt="Gold Chain Necklace"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            data-alt="Minimalist heavy gold chain necklace on a light background"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKl626teXv2pc5StDNqznnr9nZueizmJFI_6EuxnnFjElBl5nNfHFBGzpSQKu-Z-zbMy9AUAj9Ey9tNgemU9NsI9oEvCApytkvpiGXzpuTkBZD1lZXFwrg9_aoetw3FPcWUVehGvqN_uvrw4eeQlRhB9SCYOzn2X8AA1YMBsZYJ_7zVTJTsopDHa-r-teswH_-MCiG9KGlYmzlRjyVPGhwrMXmA7yuP8f7SQ63YSiC8VnzErEb3BHhrTXu_AQ28tWSrKgBwTEZnUs" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span
+                                class="font-label text-[10px] tracking-[0.1em] uppercase text-primary mb-1 block">Solid
+                                Gold</span>
+                            <h3 class="serif-display text-2xl font-light">Atelier Link Chain</h3>
+                        </div>
+                        <span class="font-label text-sm text-on-surface">$2,450</span>
+                    </div>
+                </div>
+                <!-- Product 2: Pendant -->
+                <div class="group cursor-pointer md:mt-12">
+                    <div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+                        <img alt="Pearl Pendant Necklace"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            data-alt="Delicate silver necklace with a single baroque pearl pendant"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgo4Vn0-0oCacaODVBZL9gixqsW3AFhJIwkLEs-PHh4nXXE3SOC5IM96WJekuX6rhHXiRVIq2d5egT6btL3fxfLpXIsIzodMacJ4TiVX54TcWOHgpxsTJ2M92RCxST5QFi_r8ZHsZb4Hinw-P-vRn22Awye1c55ZxMbc_VpMolrmLZqPFUX1olx-pCZ9SQEEf0POPkn0JbsvsRHnhc_wfCI-kE5KPRf3KSelj6Cvbmgm8Ls26vg0hV3mbFU7m9KXP4T9T8EG5aQJM" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span
+                                class="font-label text-[10px] tracking-[0.1em] uppercase text-primary mb-1 block">Baroque
+                                Pearl</span>
+                            <h3 class="serif-display text-2xl font-light">Lumière Pendant</h3>
+                        </div>
+                        <span class="font-label text-sm text-on-surface">$1,800</span>
+                    </div>
+                </div>
+                <!-- Product 3: Choker -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+                        <img alt="Silver Choker"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            data-alt="Modern sculptural silver choker necklace with organic shape"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsB2zbaBdlJTIsTxxJsORqwfWUP2Hg0ASZJDe6R4uqdO4wSRHeF-SDv1QZg-vOHqti0VkOCEIiS94TNdyopONp9ElHAFEyYWZSvwkWEyJoco7JMTgT9tGzgu-uFQJDv143IsBmltzsaNgW1w4tv8C89zRd3bJ9EqASMsImy3NkHceYD0j7OYM2jPjeadEHWQmZnYndms1VofNFvjW6vk7u9zN28veetiw6TWlMKG5A7PX5dxVpR28eC2KGe5kko_oX6doHYOY2FCc" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span
+                                class="font-label text-[10px] tracking-[0.1em] uppercase text-primary mb-1 block">Brushed
+                                Silver</span>
+                            <h3 class="serif-display text-2xl font-light">Orbit Choker</h3>
+                        </div>
+                        <span class="font-label text-sm text-on-surface">$3,100</span>
+                    </div>
+                </div>
+                <!-- Row 2 -->
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+                        <img alt="Diamond Solitaire Necklace"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            data-alt="A delicate solitaire diamond on a fine platinum chain"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcg90BOLDfqmm7cDqznuIpHihVjpwpzHryO9Z3KZqacj8MqwZzvsYM6Ik_nV1k_uOrUVngmvW2peUi4DmPR66Y88YfuLa2Abr08K2cVcXeMothGVRjJ-9Xb_Akgvt0rPb5FKHf4Y2kHq8O464FoOJDcbimLwePcJRKxhxf71go54XYQa5kV1GrlXAH0d_0qq7CEnAwrCGwm5PE_M_6bg7Iqg3N3D0vN9DGcEPE1UkPPygHRYyW5vf5g-Pr4MnFvybfVZvNeqY_QoM" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span
+                                class="font-label text-[10px] tracking-[0.1em] uppercase text-primary mb-1 block">Platinum</span>
+                            <h3 class="serif-display text-2xl font-light">Pure Drop Solitaire</h3>
+                        </div>
+                        <span class="font-label text-sm text-on-surface">$5,200</span>
+                    </div>
+                </div>
+                <div class="group cursor-pointer md:mt-12">
+                    <div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+                        <img alt="Gold Lariat"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            data-alt="Long layered gold lariat necklace with geometric accents"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvsQDwdMuo5OJAQJ6p8PAzG__LxLeFVUDXf6l3l_86ms_AutY_f-zFj21TKI4pcNL78OtQgv3rypGJKazQ_oI53PMTufs8cLf7MvA7NG9a3ZvXAQgpKBBHN-hRbxFLR5hZJYEz2rffuOU1xpd5TcygpjmHAcH2P25_lk6fr5-3Bxsfak0FavdWi2fL9OIF9503zrmzQLV1zZC7CyUpZLhZfZ1x7TDJsTrOKaNoCNSD72xIxv7E6YwACQuu0_EytxY-duORc7VBIII" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span
+                                class="font-label text-[10px] tracking-[0.1em] uppercase text-primary mb-1 block">Multi-layer</span>
+                            <h3 class="serif-display text-2xl font-light">Cascading Verve</h3>
+                        </div>
+                        <span class="font-label text-sm text-on-surface">$2,900</span>
+                    </div>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="aspect-[3/4] bg-surface-container mb-6 overflow-hidden relative">
+                        <img alt="Heavy Silver Necklace"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-1000"
+                            data-alt="Bold sculptural silver necklace with heavy circular links"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzEvuAwdbQE7OgWAXuQrF3gPJL8PGFouy_zSb1vH0CrhHeNblfYibzGGIFy_KzjXe-iJLJZKRgtxtVePgw4ZkDKsqqyUQtnoGlNLd-k77SYrPEvii6BNhYdGDJzaT9XcErJP-RcNOs4FSOVghXZ_XynJ7AnferLiEb_SO0r4dDQs8Fi-ZzCr-8YqTw_UA-yF8qre-uyGIeFmAwtmlFc2bIDbR79cn3kCLuxP__sbaKBDkR-w5WALNebH3zGJ6CtpAhFEb2XWRbUSc" />
+                        <div
+                            class="absolute inset-0 bg-on-background/5 opacity-0 group-hover:opacity-100 transition-opacity">
+                        </div>
+                    </div>
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <span
+                                class="font-label text-[10px] tracking-[0.1em] uppercase text-primary mb-1 block">Sterling
+                                925</span>
+                            <h3 class="serif-display text-2xl font-light">Heritage Curve</h3>
+                        </div>
+                        <span class="font-label text-sm text-on-surface">$1,450</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Editorial Divider -->
+        <section class="mt-48 px-12">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-12 items-center">
+                <div class="md:col-span-7 bg-surface-container-low aspect-video flex items-center justify-center p-24">
+                    <p class="serif-display text-4xl md:text-5xl font-light italic leading-tight text-center">
+                        "Jewelry is the final signature on a woman's presence."
+                    </p>
+                </div>
+                <div class="md:col-span-5">
+                    <div class="aspect-square bg-surface-container overflow-hidden">
+                        <img alt="Workshop Detail" class="w-full h-full object-cover"
+                            data-alt="Close up of a jeweler's hands working with gold wire and tools"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPVRSD8I1a5h_dgexBvj0jR7PphJTQnduKjuaXhKpAqkRZrvBsNFjWjcSrvqa8481zR3J21bSAYuLRX980AsfJCqv4Z4CX-vxKXeoPkAAJbQSxIgJ2T6PV-_CXlUOVw2WoBVK6LBBpBbchWr-o-lEcjnqtXNWKKNfD2jVgLbSfPAJ99wi8y7fd3Mhp_rnvlkGNTLDq2Q-iL1Y2zpGd_6hzVh6we7QdlAdguVxInkn3atrqNZrh6gfN9P3aX3_gP9Lqdb4DQc3UsNE" />
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer
+        class="w-full px-12 py-24 flex flex-col items-center gap-12 bg-[#f4f4f0] dark:bg-[#1a1a1a] full-width rounded-none tonal-shift from surface-container-low flat no-shadows">
+        <h2 class="font-['Noto_Serif'] text-xl tracking-[0.2em] text-[#2f3430] dark:text-[#faf9f6]">VEIRA</h2>
+        <nav class="flex flex-wrap justify-center gap-12">
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100 duration-300"
+                href="#">The Atelier</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100 duration-300"
+                href="#">Bespoke</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100 duration-300"
+                href="#">Care Guide</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100 duration-300"
+                href="#">Shipping</a>
+            <a class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#5f5e5e] hover:underline decoration-1 underline-offset-4 transition-all opacity-80 hover:opacity-100 duration-300"
+                href="#">Contact</a>
+        </nav>
+        <div class="flex flex-col items-center gap-6">
+            <p class="font-['Manrope'] text-[11px] tracking-[0.15rem] uppercase text-[#2f3430] dark:text-[#faf9f6]">©
+                2024 VEIRA ATELIER. ALL RIGHTS RESERVED.</p>
+            <div class="flex gap-8">
+                <a class="text-on-surface hover:text-primary transition-colors" href="#">
+                    <span class="material-symbols-outlined text-sm">public</span>
+                </a>
+                <a class="text-on-surface hover:text-primary transition-colors" href="#">
+                    <span class="material-symbols-outlined text-sm">share</span>
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
